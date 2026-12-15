@@ -31,8 +31,8 @@
 
   --z-hero: 0;
   --z-grid: 1;
-  --z-top-bar: 2;
-  --z-screen: 3;
+  --z-screen: 2;
+  --z-top-bar: 3;
   --z-toast: 4;
   --z-player: 5;
 
@@ -94,6 +94,9 @@
   --row-bg: rgba(255, 255, 255, 0.07);
   --switch-off: rgba(120, 120, 128, 0.4);
   --switch-on: #34c759;
+  --fps-good: #30d158;
+  --fps-fair: #ffd60a;
+  --fps-poor: #ff453a;
   --destructive: #ff453a;
   --destructive-on-light: #d70015;
   --destructive-fill: #ff3b30;

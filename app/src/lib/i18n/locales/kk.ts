@@ -51,6 +51,7 @@ export const kk: Locale = {
       noRoot: 'Root рұқсаты жоқ',
       tv: 'Теледидар',
       ip: 'IP мекенжайы',
+      showFps: 'FPS көрсету',
     },
     wallpaper: {
       title: 'Тұсқағаз',

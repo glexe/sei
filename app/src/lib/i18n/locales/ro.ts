@@ -51,6 +51,7 @@ export const ro: Locale = {
       noRoot: 'Fără acces root',
       tv: 'Televizor',
       ip: 'Adresă IP',
+      showFps: 'Afișează FPS',
     },
     wallpaper: {
       title: 'Imagine de fundal',

@@ -11,3 +11,7 @@
   font-weight: 600;
   font-variant-numeric: tabular-nums;
 }
+
+.solid {
+  background: var(--control);
+}

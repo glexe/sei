@@ -51,6 +51,7 @@ export const nl: Locale = {
       noRoot: 'Geen roottoegang',
       tv: 'Tv',
       ip: 'IP-adres',
+      showFps: 'FPS tonen',
     },
     wallpaper: {
       title: 'Achtergrond',

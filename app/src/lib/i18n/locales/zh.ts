@@ -50,6 +50,7 @@ export const zh: Locale = {
       noRoot: '无 root 权限',
       tv: '电视',
       ip: 'IP 地址',
+      showFps: '显示 FPS',
     },
     wallpaper: {
       title: '壁纸',

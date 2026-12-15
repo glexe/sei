@@ -51,6 +51,7 @@ export const uk: Locale = {
       noRoot: 'Немає прав root',
       tv: 'Телевізор',
       ip: 'IP-адреса',
+      showFps: 'Показувати FPS',
     },
     wallpaper: {
       title: 'Шпалери',

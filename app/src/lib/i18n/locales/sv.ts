@@ -51,6 +51,7 @@ export const sv: Locale = {
       noRoot: 'Ingen rootåtkomst',
       tv: 'TV',
       ip: 'IP-adress',
+      showFps: 'Visa FPS',
     },
     wallpaper: {
       title: 'Bakgrund',

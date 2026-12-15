@@ -51,6 +51,7 @@ export const ja: Locale = {
       noRoot: 'root権限なし',
       tv: 'テレビ',
       ip: 'IPアドレス',
+      showFps: 'FPSを表示',
     },
     wallpaper: {
       title: '壁紙',

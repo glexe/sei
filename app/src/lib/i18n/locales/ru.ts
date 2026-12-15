@@ -51,6 +51,7 @@ export const ru: Locale = {
       noRoot: 'Нет прав root',
       tv: 'Телевизор',
       ip: 'IP-адрес',
+      showFps: 'Показывать FPS',
     },
     wallpaper: {
       title: 'Обои',

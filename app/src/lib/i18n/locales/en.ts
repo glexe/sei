@@ -49,6 +49,7 @@ export const en = {
       noRoot: 'No Root Access',
       tv: 'TV',
       ip: 'IP Address',
+      showFps: 'Show FPS',
     },
     wallpaper: {
       title: 'Wallpaper',

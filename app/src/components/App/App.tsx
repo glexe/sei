@@ -147,8 +147,9 @@ export function App() {
           clockFormat={settings.clockFormat}
           showWeekday={settings.showWeekday}
           showDate={settings.showDate}
+          showFps={settings.showFps}
           faded={scrolled}
-          hidden={overlayOpen}
+          hidden={overlayOpen || active.kind === 'confirm' || active.kind === 'uninstalled'}
         />
         <AppGrid
           apps={apps}

@@ -51,6 +51,7 @@ export const tr: Locale = {
       noRoot: 'Root erişimi yok',
       tv: 'TV',
       ip: 'IP Adresi',
+      showFps: "FPS'yi göster",
     },
     wallpaper: {
       title: 'Duvar kâğıdı',

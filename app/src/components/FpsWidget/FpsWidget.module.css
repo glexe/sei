@@ -1,0 +1,17 @@
+/* Room for two digits, so the pill keeps its size. */
+.value {
+  min-width: 2ch;
+  text-align: right;
+}
+
+.good {
+  color: var(--fps-good);
+}
+
+.fair {
+  color: var(--fps-fair);
+}
+
+.poor {
+  color: var(--fps-poor);
+}

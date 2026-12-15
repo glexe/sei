@@ -51,6 +51,7 @@ export const ko: Locale = {
       noRoot: '루트 권한 없음',
       tv: 'TV',
       ip: 'IP 주소',
+      showFps: 'FPS 표시',
     },
     wallpaper: {
       title: '배경화면',

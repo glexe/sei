@@ -51,6 +51,7 @@ export const el: Locale = {
       noRoot: 'Χωρίς πρόσβαση root',
       tv: 'Τηλεόραση',
       ip: 'Διεύθυνση IP',
+      showFps: 'Εμφάνιση FPS',
     },
     wallpaper: {
       title: 'Ταπετσαρία',

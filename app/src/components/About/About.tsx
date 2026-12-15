@@ -8,7 +8,7 @@ import { List } from '../../primitives/List/List';
 import { AppIcon } from '../AppIcon/AppIcon';
 import type { Props } from './types';
 
-export function About({ focus, onFocus, onBack }: Props) {
+export function About({ settings, focus, onFocus, onChange, onBack }: Props) {
   const { t } = useI18n();
   const [service, setService] = useState<ServiceStatus | null>(null);
   const [tv, setTv] = useState<TvInfo | null>(null);
@@ -32,11 +32,20 @@ export function About({ focus, onFocus, onBack }: Props) {
     { id: 'tv', label: t('about.tv'), value: tv?.model },
     { id: 'webos', label: 'webOS', value: tv?.webos },
     { id: 'ip', label: t('about.ip'), value: ip },
+    { id: 'showFps', label: t('about.showFps'), toggle: settings.showFps },
   ];
 
   return (
     <ListScreen title={t('about.title')} preview={<AppIcon />} caption="Sei">
-      <List rows={rows} focus={focus ?? 0} onFocus={onFocus} onSelect={() => {}} onBack={onBack} />
+      <List
+        rows={rows}
+        focus={focus ?? 0}
+        onFocus={onFocus}
+        onSelect={(row) => {
+          if (row.id === 'showFps') onChange({ showFps: !settings.showFps });
+        }}
+        onBack={onBack}
+      />
     </ListScreen>
   );
 }

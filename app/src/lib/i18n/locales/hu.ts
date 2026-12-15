@@ -51,6 +51,7 @@ export const hu: Locale = {
       noRoot: 'Nincs root-hozzáférés',
       tv: 'Tévé',
       ip: 'IP-cím',
+      showFps: 'FPS megjelenítése',
     },
     wallpaper: {
       title: 'Háttérkép',

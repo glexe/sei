@@ -7,6 +7,7 @@ export interface Props {
   clockFormat: ClockFormat;
   showWeekday: boolean;
   showDate: boolean;
+  showFps: boolean;
   faded: boolean;
   hidden: boolean;
 }

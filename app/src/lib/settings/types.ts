@@ -11,6 +11,8 @@ export interface Settings {
   clockFormat: ClockFormat;
   showWeekday: boolean;
   showDate: boolean;
+  // Takes the weather's place in the top bar.
+  showFps: boolean;
   // Two-letter codes; null plays the file's default audio and leaves subtitles off.
   audioLanguage: string | null;
   subtitleLanguage: string | null;

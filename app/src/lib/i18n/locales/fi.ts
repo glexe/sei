@@ -51,6 +51,7 @@ export const fi: Locale = {
       noRoot: 'Ei root-oikeuksia',
       tv: 'TV',
       ip: 'IP-osoite',
+      showFps: 'Näytä FPS',
     },
     wallpaper: {
       title: 'Taustakuva',

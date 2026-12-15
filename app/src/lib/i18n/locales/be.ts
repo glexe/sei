@@ -51,6 +51,7 @@ export const be: Locale = {
       noRoot: 'Няма правоў root',
       tv: 'Тэлевізар',
       ip: 'IP-адрас',
+      showFps: 'Паказваць FPS',
     },
     wallpaper: {
       title: 'Шпалеры',

@@ -94,7 +94,7 @@ export function Settings({ settings, onChange, onClose }: Props) {
           <DateTimeSettings {...list} settings={settings} onChange={onChange} onBack={nav.pop} />
         );
       case 'about':
-        return <About {...list} onBack={nav.pop} />;
+        return <About {...list} settings={settings} onChange={onChange} onBack={nav.pop} />;
       case 'language':
         return (
           <LanguageSettings

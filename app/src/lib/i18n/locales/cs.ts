@@ -51,6 +51,7 @@ export const cs: Locale = {
       noRoot: 'Bez oprávnění root',
       tv: 'Televizor',
       ip: 'IP adresa',
+      showFps: 'Zobrazit FPS',
     },
     wallpaper: {
       title: 'Tapeta',

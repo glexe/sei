@@ -12,6 +12,7 @@ export const DEFAULTS: Settings = {
   clockFormat: '24h',
   showWeekday: false,
   showDate: false,
+  showFps: false,
   audioLanguage: null,
   subtitleLanguage: null,
 };

@@ -51,6 +51,7 @@ export const pl: Locale = {
       noRoot: 'Brak dostępu root',
       tv: 'Telewizor',
       ip: 'Adres IP',
+      showFps: 'Pokazuj FPS',
     },
     wallpaper: {
       title: 'Tapeta',

@@ -50,6 +50,7 @@ export const th: Locale = {
       noRoot: 'ไม่มีสิทธิ์ root',
       tv: 'ทีวี',
       ip: 'ที่อยู่ IP',
+      showFps: 'แสดง FPS',
     },
     wallpaper: {
       title: 'วอลเปเปอร์',

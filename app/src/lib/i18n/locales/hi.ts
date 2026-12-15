@@ -51,6 +51,7 @@ export const hi: Locale = {
       noRoot: 'रूट एक्सेस नहीं',
       tv: 'टीवी',
       ip: 'IP पता',
+      showFps: 'FPS दिखाएँ',
     },
     wallpaper: {
       title: 'वॉलपेपर',

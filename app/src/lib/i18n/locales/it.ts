@@ -51,6 +51,7 @@ export const it: Locale = {
       noRoot: 'Nessun accesso root',
       tv: 'TV',
       ip: 'Indirizzo IP',
+      showFps: 'Mostra FPS',
     },
     wallpaper: {
       title: 'Sfondo',

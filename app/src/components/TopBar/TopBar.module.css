@@ -8,6 +8,10 @@
   align-items: center;
   justify-content: space-between;
   pointer-events: none;
+}
+
+/* Hidden one by one: the frame rate stays visible over the scrolled grid and every screen. */
+.item {
   transition: opacity var(--t-med) var(--ease);
 }
 
