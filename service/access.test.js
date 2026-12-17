@@ -26,16 +26,19 @@ describe('isHome', () => {
 });
 
 describe('isPackage', () => {
-  it.each(['com.glexe.sei', 'com.glexe.sei-1234'])('accepts %s', (sender) => {
+  it.each(['io.github.glexe.sei', 'io.github.glexe.sei-1234'])('accepts %s', (sender) => {
     expect(isPackage(sender)).toBe(true);
   });
 
-  it.each([undefined, '', 'com.glexe.sei.service', 'com.glexe.seii', 'com.webos.app.home'])(
-    'rejects %s',
-    (sender) => {
-      expect(isPackage(sender)).toBe(false);
-    },
-  );
+  it.each([
+    undefined,
+    '',
+    'io.github.glexe.sei.service',
+    'io.github.glexe.seii',
+    'com.webos.app.home',
+  ])('rejects %s', (sender) => {
+    expect(isPackage(sender)).toBe(false);
+  });
 });
 
 describe('storage paths', () => {

@@ -42,7 +42,7 @@ describe('arrange', () => {
   });
 
   it("leaves out Sei's own package", () => {
-    const ids = arrange([{ id: 'com.glexe.sei', title: 'Sei' }, { id: 'x.other' }]).map(
+    const ids = arrange([{ id: 'io.github.glexe.sei', title: 'Sei' }, { id: 'x.other' }]).map(
       (a) => a.id,
     );
     expect(ids).toEqual([FILES_TILE.id, SETTINGS_TILE.id, 'x.other']);

@@ -40,7 +40,10 @@ With the remote:
 3. Restart the TV, and set **Power On Screen** to **Home** in the TV settings.
 
 Homebrew Channel also updates Sei and uninstalls it. After uninstalling, press Home: Sei offers to restart the TV, and
-LG Home returns.
+LG Home returns. Only the settings stay on the TV, in `/var/lib/sei`, for the next install.
+
+Version 0.10.0 and older had another app id, `com.glexe.sei`, and don't update to newer ones: uninstall the old Sei and
+restart the TV, then install the new one. Your settings are kept.
 
 Or from macOS or Linux over SSH (`ssh root@<TV_IP>` has to work):
 
@@ -75,8 +78,8 @@ The app installs as `com.webos.app.home` version 99 in `/media/system/apps`, the
 updates. The app manager runs the highest version of an id, so Sei becomes Home: on boot, power-on, the Home key and
 when an app closes. Nothing is patched.
 
-It travels in the package `com.glexe.sei`, which is the same web app: opened as an app, it shows the setup screen that
-installs it as Home. Homebrew Channel only replaces the package; Sei notices a newer one, copies it over itself and
+It travels in the package `io.github.glexe.sei`, which is the same web app: opened as an app, it shows the setup screen
+that installs it as Home. Homebrew Channel only replaces the package; Sei notices a newer one, copies it over itself and
 reloads.
 
 A small Node service (`service/`, root) does what a web app can't: list, launch and uninstall apps, cache their icons

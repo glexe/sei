@@ -4,7 +4,7 @@ set -e
 cd "$(dirname "$0")"
 HOME_DIR=/media/system/apps/usr/palm/applications/com.webos.app.home
 ELEVATE=/media/developer/apps/usr/palm/services/org.webosbrew.hbchannel.service/elevate-service
-SERVICE=com.glexe.sei.service
+SERVICE=io.github.glexe.sei.service
 MIN_SDK=10
 
 die() {
@@ -24,7 +24,7 @@ install_package() {
   echo 'Installing the package'
   # The installer answers through a subscription that never ends by itself.
   { timeout 90 luna-send -i luna://com.webos.appInstallService/dev/install \
-    "{\"id\":\"com.glexe.sei\",\"ipkUrl\":\"$PWD/sei.ipk\",\"subscribe\":true}"; } 2>/dev/null |
+    "{\"id\":\"io.github.glexe.sei\",\"ipkUrl\":\"$PWD/sei.ipk\",\"subscribe\":true}"; } 2>/dev/null |
     {
       while read -r line; do
         case $line in

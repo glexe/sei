@@ -2,8 +2,8 @@
 
 const path = require('path');
 
-const SERVICE_ID = 'com.glexe.sei.service';
-const PACKAGE_ID = 'com.glexe.sei';
+const SERVICE_ID = 'io.github.glexe.sei.service';
+const PACKAGE_ID = 'io.github.glexe.sei';
 const APP_MANAGER = 'luna://com.webos.service.applicationmanager';
 const APP_INSTALLER = 'luna://com.webos.appInstallService';
 // LG's detector of HDMI devices: it recognizes them by SPD and CEC and downloads their brands' logos.

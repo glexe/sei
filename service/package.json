@@ -1,5 +1,5 @@
 {
-  "name": "com.glexe.sei.service",
+  "name": "io.github.glexe.sei.service",
   "version": "0.10.0",
   "private": true,
   "main": "service.js"

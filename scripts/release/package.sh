@@ -11,4 +11,4 @@ mkdir dist/service
 cp service/*.js service/package.json service/services.json dist/service/
 rm dist/service/*.test.js
 ares-package --no-minify dist/host dist/service -o dist
-mv dist/com.glexe.sei_*.ipk dist/sei.ipk
+mv dist/io.github.glexe.sei_*.ipk dist/sei.ipk

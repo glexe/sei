@@ -1,6 +1,6 @@
-export const PACKAGE_ID = 'com.glexe.sei';
+export const PACKAGE_ID = 'io.github.glexe.sei';
 
-export const SERVICE_ID = 'com.glexe.sei.service';
+export const SERVICE_ID = 'io.github.glexe.sei.service';
 
 export const HOMEBREW = 'luna://org.webosbrew.hbchannel.service';
 

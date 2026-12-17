@@ -4,7 +4,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 
 const SOURCE = 'https://github.com/glexe/sei';
 const DOWNLOADS = process.env.DOWNLOADS ?? `${SOURCE}/releases/latest/download`;
-const MANIFEST = 'com.glexe.sei.manifest.json';
+const MANIFEST = 'io.github.glexe.sei.manifest.json';
 
 const appinfo = JSON.parse(readFileSync('tv/host/appinfo.json', 'utf8'));
 const ipk = readFileSync('dist/sei.ipk');

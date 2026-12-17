@@ -1,5 +1,5 @@
 {
-  "id": "com.glexe.sei.service",
+  "id": "io.github.glexe.sei.service",
   "description": "Backend for Sei: lists, launches and uninstalls apps, lists USB files",
-  "services": [{ "name": "com.glexe.sei.service" }]
+  "services": [{ "name": "io.github.glexe.sei.service" }]
 }
