@@ -1,6 +1,6 @@
 {
   "name": "io.github.glexe.sei.service",
-  "version": "0.10.0",
+  "version": "0.11.0",
   "private": true,
   "main": "service.js"
 }
